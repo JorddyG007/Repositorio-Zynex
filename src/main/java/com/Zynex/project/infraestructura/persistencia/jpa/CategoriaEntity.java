@@ -18,7 +18,7 @@ public class CategoriaEntity implements Serializable {
 
 	@Id
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
-	private int id;
+	private long id;
 
 	private String nombre;
 	private String descripcion;
