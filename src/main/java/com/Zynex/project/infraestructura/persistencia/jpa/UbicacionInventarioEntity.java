@@ -28,4 +28,8 @@ public class UbicacionInventarioEntity implements Serializable {
 	@ManyToOne
 	@JoinColumn(name = "almacen_id")
 	private AlmacenEntity almacen;
+	
+	@ManyToOne
+	@JoinColumn(name = "producto_id")
+	private ProductoEntity producto;
 }

@@ -31,4 +31,8 @@ public class DetalleCompraEntity implements Serializable {
 	@ManyToOne
 	@JoinColumn(name = "compra_id")
 	private CompraEntity compra;
+	
+	@ManyToOne
+	@JoinColumn(name = "producto_id")
+	private ProductoEntity producto;
 }

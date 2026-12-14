@@ -30,4 +30,8 @@ public class ProductoProveedorEntity implements Serializable {
 	@ManyToOne
 	@JoinColumn(name = "proveedor_id")
 	private ProveedorEntity proveedor;
+	
+	@ManyToOne
+	@JoinColumn(name = "producto_id")
+	private ProductoEntity producto;
 }
